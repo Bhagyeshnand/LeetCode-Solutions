@@ -1575,6 +1575,7 @@ My Personal Leetcode Notebook !
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3983-subsequence-after-one-replacement](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -1690,6 +1691,7 @@ My Personal Leetcode Notebook !
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3437-maximum-total-damage-with-spell-casting) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3643-flip-square-submatrix-vertically) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3983-subsequence-after-one-replacement](https://github.com/Bhagyeshnand/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
